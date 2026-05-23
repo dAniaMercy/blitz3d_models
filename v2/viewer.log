@@ -1,0 +1,5 @@
+Loaded: CI.b3d | 10631 verts | 16209 tris | 60 bones | seqs: Default, Combat_Idle, combat_idle_to_combat_walk, Combat_walk (+4)
+Loaded: GOC.b3d | 2924 verts | 4630 tris | 56 bones | seqs: idle, walk, crouch, crouch_walk (+7)
+Loaded: apache.b3d | 1467 verts | 1078 tris | 1 bones | seqs: Animation
+Loaded: SCP-939_updated.b3d | 7645 verts | 11488 tris | 91 bones | seqs: SCP-939 ArmatureAction
+Loaded: scp_106.b3d | 3431 verts | 5497 tris | 57 bones | seqs: Default, ceiling_grab, ceiling_rise, ceiling_walk (+7)
